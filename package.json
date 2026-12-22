@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "mammoth": "^1.13.1",
+    "pdf-parse": "^2.4.5",
+    "playwright-core": "^1.66.0"
+  }
+}

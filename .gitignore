@@ -1,0 +1,14 @@
+node_modules/
+Curriculos/
+modelos/
+historico.txt
+perfil.json
+Vagas.html
+.chrome-perfil/
+*.pdf
+*.docx
+preview-*.png
+vagas-importadas.txt
+fonte-dez.csv
+.env
+.env.*
